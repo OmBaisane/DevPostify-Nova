@@ -40,6 +40,10 @@
     letter-spacing: -0.02em;
   }
 
+  textarea {
+    resize: none !important;
+  }
+
   code,
   pre,
   kbd {
